@@ -1,0 +1,1 @@
+// Supprimer le fichier car nous n'avons plus besoin de comparer les modèles
